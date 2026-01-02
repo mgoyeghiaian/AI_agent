@@ -108,9 +108,4 @@ This project demonstrates:
 - MySQL (WAMP recommended)
 - Hugging Face account + token
 
-### Install
 
-```bash
-cd backend
-npm install
-```
